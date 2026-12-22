@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.1",
-  "versionCode": 10001,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.1/nickey-v1.0.1.apk",
-  "sha256": "63ec1430e1f03c44c668d2c9b19968fa263e1d30e087053347da452a531124a2",
-  "sizeBytes": 2351809,
-  "notes": "First release built by the pipeline. Signed, checked and published automatically.",
-  "publishedAt": "2026-12-22T15:53:55Z"
+  "versionName": "1.0.2",
+  "versionCode": 10002,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.2/nickey-v1.0.2.apk",
+  "sha256": "e231147fcda727027b149166ddbbb2c66b8b82c171d505c4fb6c71a8e2b16f93",
+  "sizeBytes": 2384577,
+  "notes": "Smoother app, reactions and polls\n\n- The app is noticeably smoother: screens and scrolling are precompiled at install\n- Chat: emoji reactions, polls, swipe to reply and long-press actions\n- Messages show each student's name and roll number\n- Each campus sees only its own chat room plus All campuses\n- Faster ACET sign-in with live progress\n- Campus map controls moved within thumb reach",
+  "publishedAt": "2026-12-22T16:30:03Z"
 }

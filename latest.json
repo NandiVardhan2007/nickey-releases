@@ -4,6 +4,6 @@
   "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.1/nickey-v1.0.1.apk",
   "sha256": "63ec1430e1f03c44c668d2c9b19968fa263e1d30e087053347da452a531124a2",
   "sizeBytes": 2351809,
-  "notes": "Point releases and the in-app updater at NandiVardhan2007/nickey-releases\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+  "notes": "First release built by the pipeline. Signed, checked and published automatically.",
   "publishedAt": "2026-12-22T15:53:55Z"
 }

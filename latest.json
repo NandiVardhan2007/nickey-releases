@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.0",
-  "versionCode": 10000,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.0/nickey-v1.0.0.apk",
-  "sha256": "d2fe156cc148bc8100378a4ffff456a5ee61bc7d5f66617a3f3f286c13925ceb",
-  "sizeBytes": 2351805,
-  "notes": "First release of NICKEY for Android.\n- Attendance, marks and exams from the ACET portal\n- Timetable with class reminders, leave planner and CGPA calculator\n- Friends, chats, ride sharing and free-together\n- 3D campus map with friends on it\n- Home-screen widget, app icons and in-app updates",
-  "publishedAt": "2026-12-22T15:42:35Z"
+  "versionName": "1.0.1",
+  "versionCode": 10001,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.1/nickey-v1.0.1.apk",
+  "sha256": "63ec1430e1f03c44c668d2c9b19968fa263e1d30e087053347da452a531124a2",
+  "sizeBytes": 2351809,
+  "notes": "Point releases and the in-app updater at NandiVardhan2007/nickey-releases\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+  "publishedAt": "2026-12-22T15:53:55Z"
 }

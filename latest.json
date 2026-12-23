@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.6",
-  "versionCode": 10006,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.6/nickey-v1.0.6.apk",
-  "sha256": "3987e4ba6ba86597284bd803efcce80053d7ddcad4a27e8824d866e51fc37b50",
-  "sizeBytes": 2417345,
-  "notes": "New campus map with directions\n\n- Tap a building or place to see it, then Directions for the way there, with distance and walking time\n- Sharper grounds and courts, a moving Emblem fountain, kerb walls, lamps and visitor parking\n- Labels, Trees and Map guide buttons work again\n- Corrected roads, paths and entrances",
-  "publishedAt": "2026-12-23T05:03:38Z"
+  "versionName": "1.0.7",
+  "versionCode": 10007,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.7/nickey-v1.0.7.apk",
+  "sha256": "bc672611e4b89ee68fe9075b75f2efd27c2373ae0697e7fa1d2184235764f378",
+  "sizeBytes": 2417341,
+  "notes": "2D map switch and AUS login pause\n\n- The 2D/3D switch on the campus map is now always visible under the search box\n- AUS login is paused for now; AEC and ACET work as before\n- Students already signed in with AUS keep their saved data",
+  "publishedAt": "2026-12-23T05:13:53Z"
 }

@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.5",
-  "versionCode": 10105,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.5/nickey-v1.1.5.apk",
-  "sha256": "a5dff36cf1a780c342644be71033d522ba37152c022c6b6e87d3dab4a4a903cd",
-  "sizeBytes": 3144459,
-  "notes": "Campus map: walk under Ball Canteen Gallery, and closer detail around campus\n\n- Directions can now use the passage under Ball Canteen Gallery between the shops and the bus ground\n- Basketball hoops, the shops, the prayer garden and the entrance towers look closer to the real thing",
-  "publishedAt": "2026-12-23T11:04:39Z"
+  "versionName": "1.1.6",
+  "versionCode": 10106,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.6/nickey-v1.1.6.apk",
+  "sha256": "c42b70f5fd0a2cd0b34ebca8a13b5168b6ea82d5af1187270f71a5de87c2a5fb",
+  "sizeBytes": 3187767,
+  "notes": "Chat notifications, your own timetable and a living map\n\n- Get a notification when a message arrives, even with the app closed. Tap it to open the chat\n- Build your timetable from your own attendance, choose your class, or copy a friend's. If yours is empty after updating, open Timetable and choose it once\n- The campus map turns the way your finger goes and is much smoother, with night mode, birds, drones, vehicles and swaying trees\n- Bill Gates Bhavan now looks like the real entrance and palm garden\n- See your friends on the map and message them from their pin\n- Sharper, smaller profile photos\n- AEC sign-in is paused for now",
+  "publishedAt": "2026-12-23T15:14:08Z"
 }

@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.2",
-  "versionCode": 10102,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.2/nickey-v1.1.2.apk",
-  "sha256": "697cf18407b7c42da73e6fe8a1bb184810ec23d48a92a0b1dfceb62396af125a",
-  "sizeBytes": 3109495,
-  "notes": "- Start is always there in map directions, and refreshing never asks for your fingerprint",
-  "publishedAt": "2026-12-23T08:20:25Z"
+  "versionName": "1.1.3",
+  "versionCode": 10103,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.3/nickey-v1.1.3.apk",
+  "sha256": "ba3b168690adb0d5141ea769456ddad3d68805d7e5ab6528194380da19f5604a",
+  "sizeBytes": 3127095,
+  "notes": "- Meet Nickey, your AI companion in Chats: attendance, leave plans, pass marks and question papers",
+  "publishedAt": "2026-12-23T08:54:56Z"
 }

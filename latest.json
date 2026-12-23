@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.4",
-  "versionCode": 10104,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.4/nickey-v1.1.4.apk",
-  "sha256": "47e588db7aa91e1890e049707dc17010341dcee5655496da18b8647e6907ee23",
-  "sizeBytes": 3143663,
-  "notes": "- Voice messages: hold the microphone to talk in any chat, and Nickey understands them too",
-  "publishedAt": "2026-12-23T09:35:19Z"
+  "versionName": "1.1.5",
+  "versionCode": 10105,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.5/nickey-v1.1.5.apk",
+  "sha256": "a5dff36cf1a780c342644be71033d522ba37152c022c6b6e87d3dab4a4a903cd",
+  "sizeBytes": 3144459,
+  "notes": "Campus map: walk under Ball Canteen Gallery, and closer detail around campus\n\n- Directions can now use the passage under Ball Canteen Gallery between the shops and the bus ground\n- Basketball hoops, the shops, the prayer garden and the entrance towers look closer to the real thing",
+  "publishedAt": "2026-12-23T11:04:39Z"
 }

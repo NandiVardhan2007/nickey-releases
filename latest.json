@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.4",
-  "versionCode": 10004,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.4/nickey-v1.0.4.apk",
-  "sha256": "368c8c7ffe75e8a9e8abd3f7665fadc093c04bf04b066481c5a051a74bce3b45",
-  "sizeBytes": 2417345,
-  "notes": "Internal marks, fee receipts and a better campus map\n\n- ACET: internal marks for each semester on the Results screen\n- ACET: fee receipts in the Fees card\n- Fixed the DM&GT subject name\n- Friends' pins now sit at their exact GPS position on the map\n- Campus map checked against satellite images: buildings, courts, roads and roofs corrected\n- Easier map controls: drag to move, pinch to zoom, twist to rotate",
-  "publishedAt": "2026-12-23T01:17:54Z"
+  "versionName": "1.0.5",
+  "versionCode": 10005,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.5/nickey-v1.0.5.apk",
+  "sha256": "d743d25cc9c63b5de33fcf9f8b108e1e6a10942d32a44cc570fed3c0dd288209",
+  "sizeBytes": 2417341,
+  "notes": "- Campus map: detail from university photos, Bing and OSM",
+  "publishedAt": "2026-12-23T02:02:23Z"
 }

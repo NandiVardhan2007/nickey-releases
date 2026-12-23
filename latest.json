@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.1",
-  "versionCode": 10101,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.1/nickey-v1.1.1.apk",
-  "sha256": "da9aefb12c83f650aefa6c8b6812ac768720181f76fbc31e8a31639638c8a8a5",
-  "sizeBytes": 3109247,
-  "notes": "- New look for every screen, chat by roll number, fee receipts as PDF, instant friends and an offline map with live directions\n- Redesign the app; record walks only on campus; fix map search [skip ci]",
-  "publishedAt": "2026-12-23T07:50:09Z"
+  "versionName": "1.1.2",
+  "versionCode": 10102,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.2/nickey-v1.1.2.apk",
+  "sha256": "697cf18407b7c42da73e6fe8a1bb184810ec23d48a92a0b1dfceb62396af125a",
+  "sizeBytes": 3109495,
+  "notes": "- Start is always there in map directions, and refreshing never asks for your fingerprint",
+  "publishedAt": "2026-12-23T08:20:25Z"
 }

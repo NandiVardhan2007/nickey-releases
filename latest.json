@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.7",
-  "versionCode": 10007,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.7/nickey-v1.0.7.apk",
-  "sha256": "bc672611e4b89ee68fe9075b75f2efd27c2373ae0697e7fa1d2184235764f378",
-  "sizeBytes": 2417341,
-  "notes": "2D map switch and AUS login pause\n\n- The 2D/3D switch on the campus map is now always visible under the search box\n- AUS login is paused for now; AEC and ACET work as before\n- Students already signed in with AUS keep their saved data",
-  "publishedAt": "2026-12-23T05:13:53Z"
+  "versionName": "1.1.0",
+  "versionCode": 10100,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.0/nickey-v1.1.0.apk",
+  "sha256": "aa5de8629c32f17f8e4d6f3aa4be59efc29ddb6c9e99836976357ddd8385126f",
+  "sizeBytes": 2435048,
+  "notes": "Live directions on the campus map: compare routes and tap GO to be guided. New walk report (off until you turn it on): how far you walked and where you went, kept only on your phone.",
+  "publishedAt": "2026-12-23T05:52:42Z"
 }

@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.3",
-  "versionCode": 10103,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.3/nickey-v1.1.3.apk",
-  "sha256": "ba3b168690adb0d5141ea769456ddad3d68805d7e5ab6528194380da19f5604a",
-  "sizeBytes": 3127095,
-  "notes": "- Meet Nickey, your AI companion in Chats: attendance, leave plans, pass marks and question papers",
-  "publishedAt": "2026-12-23T08:54:56Z"
+  "versionName": "1.1.4",
+  "versionCode": 10104,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.4/nickey-v1.1.4.apk",
+  "sha256": "47e588db7aa91e1890e049707dc17010341dcee5655496da18b8647e6907ee23",
+  "sizeBytes": 3143663,
+  "notes": "- Voice messages: hold the microphone to talk in any chat, and Nickey understands them too",
+  "publishedAt": "2026-12-23T09:35:19Z"
 }

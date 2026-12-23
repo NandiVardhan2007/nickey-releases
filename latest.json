@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.3",
-  "versionCode": 10003,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.3/nickey-v1.0.3.apk",
-  "sha256": "eef988397763f0949937af24b86cae7d22ea75f4542dfdde96074a33d3ae9084",
-  "sizeBytes": 2400957,
-  "notes": "Clearer app: Can I skip?, subject matching, holidays\n\n- Home tells you class by class whether you can safely skip today or tomorrow\n- Your next step in plain words, like how many classes to reach 75%\n- Leave planner: pick days on a calendar and mark college holidays\n- Match subjects: tell the app which timetable class a portal subject is\n- Class alerts say whether you can skip; the widget shows your lowest subject\n- Smoother loading with placeholders, and cleaner subject rows\n- Updated campus map with more places and corrected names\n- The server address can no longer be changed in the app",
-  "publishedAt": "2026-12-22T17:12:48Z"
+  "versionName": "1.0.4",
+  "versionCode": 10004,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.0.4/nickey-v1.0.4.apk",
+  "sha256": "881ee391ec6ecbb16624eb232735e1091645ef86e0871cdb896aa2ddf8f38204",
+  "sizeBytes": 2400961,
+  "notes": "Better campus map and exact friend pins\n\n- Friends' pins now sit at their exact GPS position on the map\n- Campus map checked against satellite images: buildings, courts, roads and roofs corrected\n- Easier map controls: drag to move, pinch to zoom, twist to rotate",
+  "publishedAt": "2026-12-23T01:11:30Z"
 }

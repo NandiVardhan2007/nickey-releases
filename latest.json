@@ -1,9 +1,9 @@
 {
-  "versionName": "1.6.0",
-  "versionCode": 10600,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.6.0/nickey-v1.6.0.apk",
-  "sha256": "cc09c608efa7c70f7a9b2b546d2470e8f48cdaf46f8a7d0920b60ee1d1828058",
-  "sizeBytes": 5956042,
-  "notes": "Old question papers, and a campus map with real weather\n\n- Every exam paper since 2024 and the model papers, for your branch and semester, in Papers and notes\n- The campus map needs far less memory, so it should no longer close the app on some phones\n- Dusk falls when the sun really sets at college, and when it rains outside, it rains on the map\n- People and trees on the map no longer pass through walls and each other's way\n- The website now works like the app, with private chats, rides and Ask Nickey",
-  "publishedAt": "2026-12-24T14:37:20Z"
+  "versionName": "1.7.0",
+  "versionCode": 10700,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.7.0/nickey-v1.7.0.apk",
+  "sha256": "2df4a94af98cc9df697da058c4d337c89c445a1c216ade36a46ee303124baefc",
+  "sizeBytes": 5956218,
+  "notes": "Mid 1 and Mid 2 marks, and papers for the university\n\n- ACET: see this semester's Mid 1 and Mid 2 marks, subject by subject, in More, Mid marks\n- Your exam portal password is used once to read them and is never saved\n- Aditya University: old and model question papers in Papers and notes, and past mid marks\n- The campus map now shows the real weather at college",
+  "publishedAt": "2026-12-24T15:04:47Z"
 }

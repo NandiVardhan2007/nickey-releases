@@ -2,7 +2,7 @@
 
 Attendance, marks, timetable and campus life for Aditya students.
 
-**Latest: [NICKEY 1.6.0](https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.6.0/nickey-v1.6.0.apk)** · 5 MB · SHA-256 `cc09c608efa7c70f7a9b2b546d2470e8f48cdaf46f8a7d0920b60ee1d1828058`
+**Latest: [NICKEY 1.7.0](https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.7.0/nickey-v1.7.0.apk)** · 5 MB · SHA-256 `2df4a94af98cc9df697da058c4d337c89c445a1c216ade36a46ee303124baefc`
 
 Install the APK on your phone. After that, the app updates itself from **Settings → Software update**.
 

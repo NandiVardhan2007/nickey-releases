@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.0",
-  "versionCode": 10700,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.7.0/nickey-v1.7.0.apk",
-  "sha256": "2df4a94af98cc9df697da058c4d337c89c445a1c216ade36a46ee303124baefc",
-  "sizeBytes": 5956218,
-  "notes": "Mid 1 and Mid 2 marks, and papers for the university\n\n- ACET: see this semester's Mid 1 and Mid 2 marks, subject by subject, in More, Mid marks\n- Your exam portal password is used once to read them and is never saved\n- Aditya University: old and model question papers in Papers and notes, and past mid marks\n- The campus map now shows the real weather at college",
-  "publishedAt": "2026-12-24T15:04:47Z"
+  "versionName": "1.7.1",
+  "versionCode": 10701,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.7.1/nickey-v1.7.1.apk",
+  "sha256": "010087e81f661eec141b0738c876107245af72b00708dacab417273fbe076024",
+  "sizeBytes": 5972602,
+  "notes": "Edit your profile photo\n\n- Drag, zoom and rotate your photo so your face fits the circle\n- See how friends will see it before you save\n- Tap Edit photo later to adjust it again\n- If your face was cut off before, choose your photo once more",
+  "publishedAt": "2026-12-24T15:20:22Z"
 }

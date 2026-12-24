@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.7",
-  "versionCode": 10107,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.7/nickey-v1.1.7.apk",
-  "sha256": "9d16bf9fa15cac1bd4f2c37b559ac565fa4a60f57d5c7bf85cf423f99fe839b1",
-  "sizeBytes": 3205331,
-  "notes": "Walk around the campus and go inside the bhavans\n\n- Tap the walking button on the map to explore the campus as a stickman, with a joystick and a jump button\n- Go inside 15 bhavans: climb the stairs and enter the classrooms and labs on every floor. Room numbers and layouts are not the real ones yet\n- Find all 72 places on campus\n- Dragging the map right now turns it right, everywhere\n- Lights on the Campus Pond bridge at night",
-  "publishedAt": "2026-12-24T01:02:59Z"
+  "versionName": "1.2.0",
+  "versionCode": 10200,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.2.0/nickey-v1.2.0.apk",
+  "sha256": "12b6a7b9df1d047821662b69bbafac368140c315eabb4c1f4677037d61d5adf1",
+  "sizeBytes": 3283783,
+  "notes": "University sign-in, live coding profiles, new widgets and more on the map\n\n- Aditya University students can sign in. NICKEY knows your college from your roll number\n- A warning in the evening when one more miss would drop a subject below 75%\n- Exams, holidays and fee dates with a countdown. Reminders stay quiet on holidays\n- Add LeetCode, GFG, CodeChef, Codeforces, HackerRank and GitHub to see live numbers, and share them with friends\n- Five home screen widgets with buttons. Add them in Settings\n- Directions to your class: add its building in the timetable and tap the arrow\n- On the map: talk to guards or run from them, buy snacks, race for points, and walk with other students if you choose to be seen\n- Report messages or people, and delete your data in Settings",
+  "publishedAt": "2026-12-24T02:47:13Z"
 }

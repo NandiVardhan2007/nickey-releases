@@ -1,9 +1,9 @@
 {
-  "versionName": "1.5.2",
-  "versionCode": 10502,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.5.2/nickey-v1.5.2.apk",
-  "sha256": "831d45dddf6a35334f8919b1a070045f6bc6eb61e5208fc93e5c05231c292b65",
-  "sizeBytes": 5914270,
-  "notes": "Sign in to all your coding sites\n\n- Add LeetCode, GeeksforGeeks, CodeChef, Codeforces, HackerRank and GitHub by signing in on their own page\n- NICKEY finds your username and never sees your password\n- Joined with Google? Type your username instead",
-  "publishedAt": "2026-12-24T13:00:56Z"
+  "versionName": "1.6.0",
+  "versionCode": 10600,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.6.0/nickey-v1.6.0.apk",
+  "sha256": "cc09c608efa7c70f7a9b2b546d2470e8f48cdaf46f8a7d0920b60ee1d1828058",
+  "sizeBytes": 5956042,
+  "notes": "Old question papers, and a campus map with real weather\n\n- Every exam paper since 2024 and the model papers, for your branch and semester, in Papers and notes\n- The campus map needs far less memory, so it should no longer close the app on some phones\n- Dusk falls when the sun really sets at college, and when it rains outside, it rains on the map\n- People and trees on the map no longer pass through walls and each other's way\n- The website now works like the app, with private chats, rides and Ask Nickey",
+  "publishedAt": "2026-12-24T14:37:20Z"
 }

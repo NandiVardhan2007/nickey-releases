@@ -1,9 +1,9 @@
 {
-  "versionName": "1.3.0",
-  "versionCode": 10300,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.3.0/nickey-v1.3.0.apk",
-  "sha256": "60ec05713d0cbd2d6367680816f584a520e3914ff40784973202d8f817aab08c",
-  "sizeBytes": 3330379,
-  "notes": "A rebuilt campus map, and updates that install more easily\n\n- The campus map has leafy trees, sharper roads and new buses. Sit in the driver's seat and ride along\n- Buses arrive, students walk to class, and teachers explain a subject in every period\n- New on the map: the bus depot, the sitting garden, Aparna Devi and RK canteens, ducks and a boat on the ponds, and a detailed Polavaram model\n- Be silly with the guards: dance, take a selfie or throw a chappal\n- NICKEY looks for a new version when you open it and gets it ready. Turn this off in Settings\n- Chats and friends use less data, and the app does less in the background\n- Signing in now names the right college",
-  "publishedAt": "2026-12-24T05:12:33Z"
+  "versionName": "1.3.1",
+  "versionCode": 10301,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.3.1/nickey-v1.3.1.apk",
+  "sha256": "93e762c675a4fce5b368311de927b6bc44525dc242f18fb4d3196314dfa3bf37",
+  "sizeBytes": 3339355,
+  "notes": "The map opens faster, and you can teleport\n\n- The campus map shows up much sooner on phones and no longer freezes after opening\n- Tap Teleport while walking and pick any place\n- Step into Viswesvaraya's real entrance hall, with the lift, trophies and marble corridors\n- New from your photos: the garden, bench ring and stone tables between C V Raman and Viswesvaraya, the bus depot sheds, and the real battery vehicles\n- Real names on the direction board, and the right uniform colours",
+  "publishedAt": "2026-12-24T06:47:58Z"
 }

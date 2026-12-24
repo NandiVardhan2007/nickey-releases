@@ -1,9 +1,9 @@
 {
-  "versionName": "1.4.0",
-  "versionCode": 10400,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.4.0/nickey-v1.4.0.apk",
-  "sha256": "f00d05a8f989add60b10bef1c3ccbbd3c49011dd756ac2e103a70d78ace3543d",
-  "sizeBytes": 3779223,
-  "notes": "Where is my bus? And much more for your studies\n\n- See college buses move on a street map, with speed, distance and arrival time, and which bus your friends are on\n- Every class shows your percentage before and after skipping it, and when you would be back above the limit\n- Exam week on Home: countdown, hall and units left, with papers and notes from students\n- Assignments and deadlines from your class representative, with a reminder the evening before\n- Placement drives checked against your CGPA, and interview stories\n- Lost and found, and campus problems, with a photo and the spot on the map\n- Smoother live location, and the app opens without a connection\n- New versions download only when you tap Download",
-  "publishedAt": "2026-12-24T08:48:27Z"
+  "versionName": "1.5.0",
+  "versionCode": 10500,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.5.0/nickey-v1.5.0.apk",
+  "sha256": "c9b7e4e4782408a6d562343c68c4d9c82f08aa7b1b462e6bf3ab7c1082754974",
+  "sizeBytes": 3783983,
+  "notes": "A simpler Home, and friends' buses that move smoothly\n\n- Home shows if you are safe, today's classes with Can skip or Attend, and what is coming up\n- Everything else is in the new More tab, with the question each thing answers\n- Chats, friends and rides are together in People\n- See your friends' buses glide along the road with speed, distance and the time they reach the college\n- Others see only a plain bus, without a name or details\n- Real birds over the campus map",
+  "publishedAt": "2026-12-24T10:09:53Z"
 }

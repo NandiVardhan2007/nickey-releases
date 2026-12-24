@@ -1,9 +1,9 @@
 {
-  "versionName": "1.5.1",
-  "versionCode": 10501,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.5.1/nickey-v1.5.1.apk",
-  "sha256": "1486e23da207e201d8628d156ed9ffbbf7fc660c3b0d48ef1543e41ad7f93531",
+  "versionName": "1.5.2",
+  "versionCode": 10502,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.5.2/nickey-v1.5.2.apk",
+  "sha256": "831d45dddf6a35334f8919b1a070045f6bc6eb61e5208fc93e5c05231c292b65",
   "sizeBytes": 5914270,
-  "notes": "Maps that open at once, and your coding year in squares\n\n- The campus map and the bus map show straight away, and the bus map opens without internet\n- Sign in to LeetCode or GitHub inside the app to add your profile\n- See a heatmap of the last year for your coding sites, and all of them together with your streak\n- Three new widgets: coding heatmap, LeetCode and GitHub\n- The founders of NICKEY now show in gold",
-  "publishedAt": "2026-12-24T12:13:26Z"
+  "notes": "Sign in to all your coding sites\n\n- Add LeetCode, GeeksforGeeks, CodeChef, Codeforces, HackerRank and GitHub by signing in on their own page\n- NICKEY finds your username and never sees your password\n- Joined with Google? Type your username instead",
+  "publishedAt": "2026-12-24T13:00:56Z"
 }

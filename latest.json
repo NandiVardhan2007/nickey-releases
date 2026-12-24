@@ -1,9 +1,9 @@
 {
-  "versionName": "1.7.1",
-  "versionCode": 10701,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.7.1/nickey-v1.7.1.apk",
-  "sha256": "010087e81f661eec141b0738c876107245af72b00708dacab417273fbe076024",
-  "sizeBytes": 5972602,
-  "notes": "Edit your profile photo\n\n- Drag, zoom and rotate your photo so your face fits the circle\n- See how friends will see it before you save\n- Tap Edit photo later to adjust it again\n- If your face was cut off before, choose your photo once more",
-  "publishedAt": "2026-12-24T15:20:22Z"
+  "versionName": "1.8.0",
+  "versionCode": 10800,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.8.0/nickey-v1.8.0.apk",
+  "sha256": "efc31cb16fe3b65bd2b7fb4a81593eb4cf41346918cc14d1eaebb222a5bfe4bd",
+  "sizeBytes": 6042244,
+  "notes": "Guests, avatars and your profile photo\n\n- Parents and visitors can open the campus map and bus map without an account: tap Continue as guest\n- Don't want to show a photo? Pick one of 12 avatars\n- No photo yet? NICKEY asks you to add a photo or an avatar once, so friends know it is you",
+  "publishedAt": "2026-12-24T16:28:14Z"
 }

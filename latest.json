@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.6",
-  "versionCode": 10106,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.6/nickey-v1.1.6.apk",
-  "sha256": "c42b70f5fd0a2cd0b34ebca8a13b5168b6ea82d5af1187270f71a5de87c2a5fb",
-  "sizeBytes": 3187767,
-  "notes": "Chat notifications, your own timetable and a living map\n\n- Get a notification when a message arrives, even with the app closed. Tap it to open the chat\n- Build your timetable from your own attendance, choose your class, or copy a friend's. If yours is empty after updating, open Timetable and choose it once\n- The campus map turns the way your finger goes and is much smoother, with night mode, birds, drones, vehicles and swaying trees\n- Bill Gates Bhavan now looks like the real entrance and palm garden\n- See your friends on the map and message them from their pin\n- Sharper, smaller profile photos\n- AEC sign-in is paused for now",
-  "publishedAt": "2026-12-23T15:14:08Z"
+  "versionName": "1.1.7",
+  "versionCode": 10107,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.1.7/nickey-v1.1.7.apk",
+  "sha256": "9d16bf9fa15cac1bd4f2c37b559ac565fa4a60f57d5c7bf85cf423f99fe839b1",
+  "sizeBytes": 3205331,
+  "notes": "Walk around the campus and go inside the bhavans\n\n- Tap the walking button on the map to explore the campus as a stickman, with a joystick and a jump button\n- Go inside 15 bhavans: climb the stairs and enter the classrooms and labs on every floor. Room numbers and layouts are not the real ones yet\n- Find all 72 places on campus\n- Dragging the map right now turns it right, everywhere\n- Lights on the Campus Pond bridge at night",
+  "publishedAt": "2026-12-24T01:02:59Z"
 }

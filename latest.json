@@ -1,9 +1,9 @@
 {
-  "versionName": "1.8.0",
-  "versionCode": 10800,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.8.0/nickey-v1.8.0.apk",
-  "sha256": "efc31cb16fe3b65bd2b7fb4a81593eb4cf41346918cc14d1eaebb222a5bfe4bd",
+  "versionName": "1.8.1",
+  "versionCode": 10801,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.8.1/nickey-v1.8.1.apk",
+  "sha256": "f2639dac543b8ef9b0889997af16ca2d856e659f6185505cd9600e02b8d7e400",
   "sizeBytes": 6042244,
-  "notes": "Guests, avatars and your profile photo\n\n- Parents and visitors can open the campus map and bus map without an account: tap Continue as guest\n- Don't want to show a photo? Pick one of 12 avatars\n- No photo yet? NICKEY asks you to add a photo or an avatar once, so friends know it is you",
-  "publishedAt": "2026-12-24T16:28:14Z"
+  "notes": "Mid marks in one tap\n\n- See your Mid 1 and Mid 2 marks without typing a password\n- Marks are now in a clear table: every subject with its descriptive, objective, assignment and total\n- Earlier internal marks use the same table",
+  "publishedAt": "2026-12-24T16:59:36Z"
 }

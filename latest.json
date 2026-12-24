@@ -1,9 +1,9 @@
 {
-  "versionName": "1.5.0",
-  "versionCode": 10500,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.5.0/nickey-v1.5.0.apk",
-  "sha256": "c9b7e4e4782408a6d562343c68c4d9c82f08aa7b1b462e6bf3ab7c1082754974",
-  "sizeBytes": 3783983,
-  "notes": "A simpler Home, and friends' buses that move smoothly\n\n- Home shows if you are safe, today's classes with Can skip or Attend, and what is coming up\n- Everything else is in the new More tab, with the question each thing answers\n- Chats, friends and rides are together in People\n- See your friends' buses glide along the road with speed, distance and the time they reach the college\n- Others see only a plain bus, without a name or details\n- Real birds over the campus map",
-  "publishedAt": "2026-12-24T10:09:53Z"
+  "versionName": "1.5.1",
+  "versionCode": 10501,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v1.5.1/nickey-v1.5.1.apk",
+  "sha256": "1486e23da207e201d8628d156ed9ffbbf7fc660c3b0d48ef1543e41ad7f93531",
+  "sizeBytes": 5914270,
+  "notes": "Maps that open at once, and your coding year in squares\n\n- The campus map and the bus map show straight away, and the bus map opens without internet\n- Sign in to LeetCode or GitHub inside the app to add your profile\n- See a heatmap of the last year for your coding sites, and all of them together with your streak\n- Three new widgets: coding heatmap, LeetCode and GitHub\n- The founders of NICKEY now show in gold",
+  "publishedAt": "2026-12-24T12:13:26Z"
 }

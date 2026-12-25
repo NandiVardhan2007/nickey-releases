@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.5",
-  "versionCode": 20105,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.5/nickey-v2.1.5.apk",
-  "sha256": "3f65613ded3530fd68c8712a07d0a3f6e67b391130963f3711065d460484c4d7",
-  "sizeBytes": 11507239,
-  "notes": "NICKEY v2.1.5\n\n- Moved Home screen profile avatar to the top-left of the fixed top bar so it never overlaps right-side theme cutout artwork (Poster, Match Day, Crimson Drop, Wise Lime, Neo-Brutalist)\n- Upgraded RollingNumber into a true mechanical 0-9 drum odometer (smooth spring roll on mount and live rolling on value updates, right-aligned digit keys, reduced-motion fallback)\n- Wired the number odometer across Android & Web hero stats: Attendance ring %, Results CGPA / Total / Passed / Failed, CGPA Goal, Mid & Internal totals, 80/20 Mid Calculator, and Fee due",
-  "publishedAt": "2026-12-25T13:42:00Z"
+  "versionName": "2.1.6",
+  "versionCode": 20106,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.6/nickey-v2.1.6.apk",
+  "sha256": "7cef897371d97da5e97e1613b7abf28e7a19429e1b411b2260b64c0c1c6de92c",
+  "sizeBytes": 15621998,
+  "notes": "NICKEY v2.1.6\n\n- Days to 75% (using real timetable periods) + Attendance Streak tracker + new DaysWidget (Days to 75% + Streak)\n- Home top bar: Refresh on left, Notification bell + enlarged 42dp profile avatar on right (zero cutout overlap)\n- Home tweaks: static attendance ring %, direct Shortcuts Edit sheet, default order (Papers, Leave Planner, Friends, Ask Nickey), customizable swipe-left gesture\n- Extracted 3rd sound from Pinterest SFX reel (Crisp Pop) + 6 soft minimal synthesized notification chimes with live-preview picker in Settings\n- All 7 Instagram reel navbars in Appearance Studio -> Customize (Expanding Label, Floating Notch, Gooey Split, Sticker Peel, Pond Hop, Spotlight Beam, Liquid Glass) with interactive live 5-tab preview\n- Appearance Studio 3-tab restructure (Basic Colors, Special Themes, Customize) + 9 exact-hex 60-30-10 palettes\n- Interactive hand-guided tour overlay + optional Home-Screen Widgets step in onboarding tutorial\n- 30-minute review & feedback prompt popup\n- Login page cleanup (logo + highlighted Sign in to NICKEY, accented fields & eye toggle) + rounded highlighted Add-a-friend search bar\n- Full /untangle-codebase cleanup (-787 net lines, -44% pre-login web bundle, fixed /api/social 64KB body limit, R2 PDF storage, DM timer threads, chat clear wipe, UTC date bug, ChatScreen DI, and flaky/broken tests)\n- Included CollegeMap updates (including monkeys.js)",
+  "publishedAt": "2026-12-25T15:30:56Z"
 }

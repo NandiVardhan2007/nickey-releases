@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.7",
-  "versionCode": 20107,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.7/nickey-v2.1.7.apk",
-  "sha256": "9a066ea43b303a25ee558abd023116b06120960ad83032dd7707dd055079c41a",
-  "sizeBytes": 15621998,
-  "notes": "NICKEY v2.1.7\n\n- Fixed invisible active pill text in Segmented controls (All classes / Today / Yesterday, tabs, toggles) across Electric Wise, PLANETONO, Crimson Drop, Periwinkle, and every other theme\n- Added contrast-safe onThumb, onBgAccent, and onSheetAccent helpers on NickeyPalette (Android) and --thumb / --on-thumb tokens (Web)\n- Fixed BackButton, BarButton, Alert dialog buttons, pull-to-refresh spinner, and Nickey suggestion chips on light/showcase themes\n- Updated 7 onAccent/accent pairs to pass WCAG AA >= 4.5:1 (ocean, crimson, royal, airbnb, instagram dark; whatsapp & amazon light)\n- Added ThemeContrastTest verifying contrast across all 61 theme and accent combinations",
-  "publishedAt": "2026-12-25T16:38:05Z"
+  "versionName": "2.1.8",
+  "versionCode": 20108,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.8/nickey-v2.1.8.apk",
+  "sha256": "85bba2cbba1c63ba75d9f1eeb06300824527d45bcdc08dde39cb14440202a5f7",
+  "sizeBytes": 15626082,
+  "notes": "NICKEY 2.1.8\n\n- Street View and Game Mode: dragging right now looks right again instead of turning left (also fixed on the web map, mapVersion 20261228g).\n- What's New: now loads real release notes for each update from GitHub Releases and caches them per version instead of repeating the same cards.",
+  "publishedAt": "2026-12-25T17:08:04Z"
 }

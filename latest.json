@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.0",
-  "versionCode": 20100,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.0/nickey-v2.1.0.apk",
-  "sha256": "649de4922f1b14458948369a4a6567253f2680564d403e47c58bce398ed2bc6e",
-  "sizeBytes": 10253014,
-  "notes": "NICKEY v2.1.0\n\n- Poster default theme + 4 new showcase themes (Match Day, Crimson Drop, Electric Wise, PLANETONO) with custom illustrations\n- Simplified Appearance Studio (Themes, Colours, Customize) with glass effect and 5 bottom bar styles\n- Native #1230FF splash screen, redesigned Swipe-Up Gate, and clean non-overlapping Sign-In\n- Instant chat delivery (SSE + Firebase Cloud Messaging push), blue read ticks, double-tap heart reactions, swipe-to-reply, and 24h Anonymous Campus Broadcast\n- 16 app icons (dedicated picker), 22 personality avatars, upgraded Contributors with live GitHub avatars, widget customizer (+ Comic font fix)\n- Updated Privacy Policy, new Terms & Conditions, and branded website Install App banner\n- Theme persistence, contrast fixes, and zero build warnings",
-  "publishedAt": "2026-12-25T07:12:04Z"
+  "versionName": "2.1.1",
+  "versionCode": 20101,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.1/nickey-v2.1.1.apk",
+  "sha256": "e8200b8b8fefacfbae4af832fa3bdd6edd05aa183aaa90c3a70228866034867a",
+  "sizeBytes": 11425319,
+  "notes": "NICKEY v2.1.1",
+  "publishedAt": "2026-12-25T08:15:43Z"
 }

@@ -1,9 +1,9 @@
 {
-  "versionName": "2.0.0",
-  "versionCode": 20000,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.0.0/nickey-v2.0.0.apk",
-  "sha256": "3b0a76b12df2ffc5ff38d13c14bf2126f9bcbd0458bf478afc852f8b735cf495",
-  "sizeBytes": 8589116,
-  "notes": "A new look, characters and your ID\n\n- 16 characters for your profile: gamer, topper, editor, back bench and more\n- Digital ID with a barcode that scans, also without internet\n- 16 home screen widgets in 3 sizes and 7 styles\n- Poster theme with big letters and drawn students\n- A bell with everything you have not read\n- Leave planner with holidays and long weekends\n- Clearer fees, and a reminder before the last day\n- Question papers open inside NICKEY, to read, share or download\n- On the campus map people look real and stay on the paths",
-  "publishedAt": "2026-12-25T04:07:25Z"
+  "versionName": "2.1.0",
+  "versionCode": 20100,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.0/nickey-v2.1.0.apk",
+  "sha256": "649de4922f1b14458948369a4a6567253f2680564d403e47c58bce398ed2bc6e",
+  "sizeBytes": 10253014,
+  "notes": "NICKEY v2.1.0\n\n- Poster default theme + 4 new showcase themes (Match Day, Crimson Drop, Electric Wise, PLANETONO) with custom illustrations\n- Simplified Appearance Studio (Themes, Colours, Customize) with glass effect and 5 bottom bar styles\n- Native #1230FF splash screen, redesigned Swipe-Up Gate, and clean non-overlapping Sign-In\n- Instant chat delivery (SSE + Firebase Cloud Messaging push), blue read ticks, double-tap heart reactions, swipe-to-reply, and 24h Anonymous Campus Broadcast\n- 16 app icons (dedicated picker), 22 personality avatars, upgraded Contributors with live GitHub avatars, widget customizer (+ Comic font fix)\n- Updated Privacy Policy, new Terms & Conditions, and branded website Install App banner\n- Theme persistence, contrast fixes, and zero build warnings",
+  "publishedAt": "2026-12-25T07:12:04Z"
 }

@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.2",
-  "versionCode": 20102,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.2/nickey-v2.1.2.apk",
-  "sha256": "9c8569d0df0242760bea115795f42b321d4f38a459ca664d8ac736def5171ae0",
-  "sizeBytes": 11425319,
-  "notes": "NICKEY v2.1.2",
-  "publishedAt": "2026-12-25T08:46:55Z"
+  "versionName": "2.1.3",
+  "versionCode": 20103,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.3/nickey-v2.1.3.apk",
+  "sha256": "c200ca51bfdbe1eb4d07bc89954de32f588e23862e68f49fdd09f649f62e4057",
+  "sizeBytes": 11474471,
+  "notes": "NICKEY v2.1.3\n\n- Papers & Questions: Upload images (auto-converted to JPG) or PDFs (up to 1.5 MB); blocks video & audio\n- Mid Marks & Internals: Clean latest-semester default with semester dropdown, subject-wise & overall totals, plus 80/20 Mid Marks Calculator (target /30 & target CGPA)\n- Results: Smooth curved SGPA trend graph across Android & Web\n- Human-friendly semester names everywhere (1st Year 1st Semester, etc.)\n- Settings: Removed Digital ID & Match subjects rows; dedicated Notifications, Privacy & About pages\n- Feedback: New Reviews (1-5 stars), Feature Requests, Feedback & Bug Reports form + Admin panel tab\n- Home attendance ring now follows the active theme accent across all themes\n- Calendar & Holiday fixes: Sat & Sun weekend holiday highlights + monthly events list, public holiday timetable fix\n- Personalized poster background marquee (NICKEY. <NAME>.)\n- Customizable Home screen shortcuts (up to 8) & Request a Ride option",
+  "publishedAt": "2026-12-25T11:46:15Z"
 }

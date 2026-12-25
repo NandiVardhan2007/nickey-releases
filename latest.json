@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.4",
-  "versionCode": 20104,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.4/nickey-v2.1.4.apk",
-  "sha256": "e83dd13721feda766609e98e26e5586068d613bcca1e595369e934b114fcab68",
+  "versionName": "2.1.5",
+  "versionCode": 20105,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.5/nickey-v2.1.5.apk",
+  "sha256": "3f65613ded3530fd68c8712a07d0a3f6e67b391130963f3711065d460484c4d7",
   "sizeBytes": 11507239,
-  "notes": "NICKEY v2.1.4\n\n- Thermal receipt printer animation for fee receipts (recessed slot, 1.1s downward feed, scalloped edge, barcode, tear-off & reprint, PDF export/share)\n- 6-step first-time user tutorial with per-account completion, skip pill, animated progress bar, shortcut picker & Replay tutorial in Settings\n- Expanding Label bottom navigation bar style with 2x2 wireframe preview in Appearance Studio\n- Hold-to-Delete liquid wave button (HoldButton) on Privacy page requiring roll-number confirmation after hold\n- FoldSend paper-plane button animation for Feedback & Ideas\n- 6 motion physics upgrades (button press spring, pull-to-refresh resistance, rolling numbers, lift & slide, card expand, success tick draw)\n- Separate Internal Marks page (unmerged from Mid Marks) & auto-scroll to Mid Calculator\n- Solid theme-highlighted cards across dark and poster themes\n- Compact Sem labels in Previous Year's Question Papers\n- Removed duplicate Feedback & ideas row from main Settings\n- Fixed BoardScreens FileProvider authority (.updates) and deprecated AutoMirrored icons",
-  "publishedAt": "2026-12-25T12:51:46Z"
+  "notes": "NICKEY v2.1.5\n\n- Moved Home screen profile avatar to the top-left of the fixed top bar so it never overlaps right-side theme cutout artwork (Poster, Match Day, Crimson Drop, Wise Lime, Neo-Brutalist)\n- Upgraded RollingNumber into a true mechanical 0-9 drum odometer (smooth spring roll on mount and live rolling on value updates, right-aligned digit keys, reduced-motion fallback)\n- Wired the number odometer across Android & Web hero stats: Attendance ring %, Results CGPA / Total / Passed / Failed, CGPA Goal, Mid & Internal totals, 80/20 Mid Calculator, and Fee due",
+  "publishedAt": "2026-12-25T13:42:00Z"
 }

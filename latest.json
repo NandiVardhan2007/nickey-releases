@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.8",
-  "versionCode": 20108,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.8/nickey-v2.1.8.apk",
-  "sha256": "85bba2cbba1c63ba75d9f1eeb06300824527d45bcdc08dde39cb14440202a5f7",
-  "sizeBytes": 15626082,
-  "notes": "NICKEY 2.1.8\n\n- Street View and Game Mode: dragging right now looks right again instead of turning left (also fixed on the web map, mapVersion 20261228g).\n- What's New: now loads real release notes for each update from GitHub Releases and caches them per version instead of repeating the same cards.",
-  "publishedAt": "2026-12-25T17:08:04Z"
+  "versionName": "2.1.9",
+  "versionCode": 20109,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.9/nickey-v2.1.9.apk",
+  "sha256": "359fcd3c438aceaad053e44c5f1997f6bc32869e39db8d7091259838d1f4cb77",
+  "sizeBytes": 16137666,
+  "notes": "NICKEY v2.1.9",
+  "publishedAt": "2026-12-26T05:52:48Z"
 }

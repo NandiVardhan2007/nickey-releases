@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.12",
-  "versionCode": 20112,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.12/nickey-v2.1.12.apk",
-  "sha256": "c38196f52c98f8aa45ee621e4e9da4edc05067f48e8a242d47095e37201340e3",
-  "sizeBytes": 16140994,
-  "notes": "NICKEY v2.1.12",
-  "publishedAt": "2026-12-26T07:03:26Z"
+  "versionName": "2.1.13",
+  "versionCode": 20113,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.13/nickey-v2.1.13.apk",
+  "sha256": "be0d582602174c6182134cc617fca88da05179ab74c4f6d290f884dc2b798258",
+  "sizeBytes": 16409634,
+  "notes": "NICKEY v2.1.13",
+  "publishedAt": "2026-12-26T07:19:41Z"
 }

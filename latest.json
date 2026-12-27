@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.17",
-  "versionCode": 20117,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.17/nickey-v2.1.17.apk",
-  "sha256": "ba7a4aa1f2d2a33d87827adaafc3c3150749d1fb422237cd5c59f1337878e6a3",
-  "sizeBytes": 16568936,
-  "notes": "NICKEY v2.1.17",
-  "publishedAt": "2026-12-26T13:37:21Z"
+  "versionName": "2.1.18",
+  "versionCode": 20118,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.18/nickey-v2.1.18.apk",
+  "sha256": "5e5059e57d3821fed5752244c83011037a927bdc9082ea4f7e59c1b8adef95f4",
+  "sizeBytes": 16932235,
+  "notes": "NICKEY 2.1.18\n\n- New Beta theme: Friendly Paper (warm cream, crisp white cards, slate-navy ink, emerald accents & mascot illustrations)\n- Appearance Studio overhaul: removed Basic Colors tab, added theme category filters, real glass optics (opacity, light bending & tint), and improved Reset button\n- Direct swipe between adjacent bottom-bar tabs (disabled on 3D Campus Map)\n- Fixed People tab segmented bar glitching back to Chats when switching to Rides\n- Removed Internal Marks section and upgraded the SGPA trend chart with Y-axis ticks, average line, Best/Avg pills, tap-to-inspect points, and draw-in animation\n- Feedback, reviews & bug reports now support up to 3 image/video attachments with admin dashboard preview\n- Settings: moved App Icon preview to the left and removed Swipe Left on Home setting\n- Landing screen swipe-up capsule now stays flush to the bottom edge with no gap during idle bob",
+  "publishedAt": "2026-12-27T06:28:51Z"
 }

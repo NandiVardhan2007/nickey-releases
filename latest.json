@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.18",
-  "versionCode": 20118,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.18/nickey-v2.1.18.apk",
-  "sha256": "5e5059e57d3821fed5752244c83011037a927bdc9082ea4f7e59c1b8adef95f4",
+  "versionName": "2.1.19",
+  "versionCode": 20119,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.19/nickey-v2.1.19.apk",
+  "sha256": "6275065a90c154893634656570e741afa41268c9e6a4fa4764754aa7dc21efb9",
   "sizeBytes": 16932235,
-  "notes": "NICKEY 2.1.18\n\n- New Beta theme: Friendly Paper (warm cream, crisp white cards, slate-navy ink, emerald accents & mascot illustrations)\n- Appearance Studio overhaul: removed Basic Colors tab, added theme category filters, real glass optics (opacity, light bending & tint), and improved Reset button\n- Direct swipe between adjacent bottom-bar tabs (disabled on 3D Campus Map)\n- Fixed People tab segmented bar glitching back to Chats when switching to Rides\n- Removed Internal Marks section and upgraded the SGPA trend chart with Y-axis ticks, average line, Best/Avg pills, tap-to-inspect points, and draw-in animation\n- Feedback, reviews & bug reports now support up to 3 image/video attachments with admin dashboard preview\n- Settings: moved App Icon preview to the left and removed Swipe Left on Home setting\n- Landing screen swipe-up capsule now stays flush to the bottom edge with no gap during idle bob",
-  "publishedAt": "2026-12-27T06:28:51Z"
+  "notes": "NICKEY 2.1.19\n\n- Wired Friendly Paper (Beta) mascot illustrations into Home, Chats, Rides & Mid Marks empty states\n- Added one-tap 'Trying Friendly Paper (Beta)?' A/B vote card on Home sending votes directly to feedback dashboard\n- Upgraded bottom-bar navigation swipe to finger-tracking HorizontalPager (disabled on 3D Campus Map, lightweight beyondViewportPageCount=0)\n- Moved feedback image/video storage to Cloudflare R2 with automatic inline fallback\n- Slowed chat thread fallback polling when live SSE stream is connected to save battery and server load\n- Cleaned up Icons.AutoMirrored.Rounded.Logout deprecation in Settings",
+  "publishedAt": "2026-12-27T07:02:52Z"
 }

@@ -1,9 +1,9 @@
 {
-    "versionName":  "2.1.22",
-    "versionCode":  20122,
-    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.22/nickey-v2.1.22.apk",
-    "sha256":  "52b99dd58dc57a2142e155198a982945a32407f6673abf4ce9ca21fc89a2248e",
+    "versionName":  "2.1.23",
+    "versionCode":  20123,
+    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.23/nickey-v2.1.23.apk",
+    "sha256":  "1b8d614a1cae2dd2cf2fab7d335355ed18c38cc5aba73124064e26671d0cc56c",
     "sizeBytes":  16933003,
-    "notes":  "Live bus map upgrades, instant chat delivery, memory/crash fixes \u0026 higher GPS accuracy\n\n- Live Bus Map: every active bus now shows its bus number, accurate road-snapped location, directional heading arrow, speed, distance \u0026 ETA (rider names/photos remain private to accepted friends)\n- Fixed your blue dot freezing on the bus map: live 3s GPS tracking + reduced dead-reckoning coast time (12s -\u003e 4s)\n- Fixed delayed chat delivery: SSE flag only activates after receiving a real event, faster fallback polling (4s on Chats / 8s with SSE) \u0026 2s open-chat refresh\n- Crash \u0026 Low-RAM fixes (for Vivo V2575 / 4GB phones): raised low-RAM cutoff to 4200MB, added bounded LRU cache + 2x downsampling for theme/mascot bitmaps, frees background 3D Map WebView on low-RAM phones, async WebView destroy on BusScreen, and filters routine idle OS reclaim kills (\u003c120MB) from crash reports\n- Higher College Map GPS accuracy: Android 12+ FUSED_PROVIDER support, outlier jump rejection, accuracy-weighted fix selection \u0026 stationary EMA smoothing\n- Responsive mobile layouts: ellipsis and width bounds across ListRow values, shortcuts, SGPA pills \u0026 StatPills",
-    "publishedAt":  "2026-12-28T08:05:05Z"
+    "notes":  "Faster startup, smoother scrolling \u0026 onboarding keyboard fix\n\n- Faster cold startup: moved ClassReminders, AttendanceWatch, and ChatAlerts scheduling off the main UI thread in MainActivity.onCreate() and deferred WalkService start past frame 1 in onResume()\n- Smoother Home scrolling: memoized derived attendance, exam, holiday, coming-up, and shortcut lists in DashboardScreen.kt to eliminate wasted work on every recomposition\n- Onboarding keyboard fix: added .imePadding() and bottom scroll clearance in NewUserTutorialScreen.kt so the keyboard never covers the display name or bio fields",
+    "publishedAt":  "2026-12-28T08:13:08Z"
 }

@@ -1,9 +1,9 @@
 {
-    "versionName":  "2.1.26",
-    "versionCode":  20126,
-    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.26/nickey-v2.1.26.apk",
-    "sha256":  "6b690bbd6ae2701f075be48b63ec3d163ab954783f6adc23f6df3cd8caaeeb5c",
+    "versionName":  "2.1.27",
+    "versionCode":  20127,
+    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.27/nickey-v2.1.27.apk",
+    "sha256":  "d992210a479fe729e314da28485969c92d27611535271f88a3cbc6724d291095",
     "sizeBytes":  16933003,
-    "notes":  "Always show blue dot indoors while protecting sharp GPS locks\n\n- Shows a best-effort blue dot indoors even on approximate (\u003e35m) fixes, with a clear note asking users to move near a window or outdoors for GPS\n- Protects sharp satellite fixes (\u003c=25m) so coarse (\u003e35m) cell/Wi-Fi guesses can never overwrite them for 3 minutes\n- Re-added balanced-power NETWORK_PROVIDER strictly as an indoor fallback",
-    "publishedAt":  "2026-12-28T08:38:30Z"
+    "notes":  "Switched support link to Just a Thanks \u0026 split Render/Vercel deployment\n\n- Replaced Buy Me a Coffee across Android and Web with https://justathanks.com/nickey (Support NICKEY / Just a Thanks)\n- Split deployment: backend-only build on Render (faster deploys) and Vercel SPA config with /api and /invite rewrites + *.vercel.app CORS support",
+    "publishedAt":  "2026-12-28T08:47:28Z"
 }

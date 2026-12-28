@@ -1,9 +1,9 @@
 {
-  "versionName": "2.1.19",
-  "versionCode": 20119,
-  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.19/nickey-v2.1.19.apk",
-  "sha256": "6275065a90c154893634656570e741afa41268c9e6a4fa4764754aa7dc21efb9",
-  "sizeBytes": 16932235,
-  "notes": "NICKEY 2.1.19\n\n- Wired Friendly Paper (Beta) mascot illustrations into Home, Chats, Rides & Mid Marks empty states\n- Added one-tap 'Trying Friendly Paper (Beta)?' A/B vote card on Home sending votes directly to feedback dashboard\n- Upgraded bottom-bar navigation swipe to finger-tracking HorizontalPager (disabled on 3D Campus Map, lightweight beyondViewportPageCount=0)\n- Moved feedback image/video storage to Cloudflare R2 with automatic inline fallback\n- Slowed chat thread fallback polling when live SSE stream is connected to save battery and server load\n- Cleaned up Icons.AutoMirrored.Rounded.Logout deprecation in Settings",
-  "publishedAt": "2026-12-27T07:02:52Z"
+    "versionName":  "2.1.20",
+    "versionCode":  20120,
+    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.20/nickey-v2.1.20.apk",
+    "sha256":  "1b7b95cbea9ca6b68414b78a5e7f7bebc3c7265e44df676d68e2b56ba7dacfef",
+    "sizeBytes":  16932679,
+    "notes":  "Fix 3D Campus Map getting stuck on mobile\n\n- Rebuilt collegemap atlas.js with the mobile stability fixes (low-power WebGL, deviceMemory \u003c= 4 light mode, shadows disabled in light mode, lower pixel ratio and ground canvas resolution)\n- Skipped parallel shader precompile (compileAsync) in bringIn() on phones and light mode to prevent hangs/crashes\n- Ensured loading screen (#boot) is always dismissed even if the initial render throws\n- Bumped mapVersion to 20261228h so cached web and Android versions load the rebuilt map bundle",
+    "publishedAt":  "2026-12-28T03:54:07Z"
 }

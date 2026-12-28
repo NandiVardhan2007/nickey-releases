@@ -1,9 +1,9 @@
 {
-    "versionName":  "2.1.24",
-    "versionCode":  20124,
-    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.24/nickey-v2.1.24.apk",
-    "sha256":  "0cf59307c981e758cbb00fa3313917f144cf0c90da7b3c07ca3e3439f39078f4",
+    "versionName":  "2.1.25",
+    "versionCode":  20125,
+    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.25/nickey-v2.1.25.apk",
+    "sha256":  "639403ec3f0f560ff4d228a92576d8d78020731af069a44cfadb7cc08bd4fd1b",
     "sizeBytes":  16933003,
-    "notes":  "High-accuracy GNSS fix for College Map \u0026 Live Bus Map\n\n- Explicitly request LocationRequest.QUALITY_HIGH_ACCURACY on Android 12+ for GPS_PROVIDER and FUSED_PROVIDER so phones use real satellite fixes (~3-5m) instead of stale 100m cell/Wi-Fi estimates\n- Prevent coarse network/fused estimates (\u003e30m) from overwriting sharper GPS satellite fixes (\u003c=20m) unless GPS is older than 2 minutes\n- Applied the same high-accuracy satellite tracking to your blue dot on the Live Bus Map",
-    "publishedAt":  "2026-12-28T08:20:51Z"
+    "notes":  "Campus Map GPS precision lock (\u003c=35m satellite fixes only)\n\n- Removed coarse NETWORK_PROVIDER from the 3D Campus Map so 100m cell/Wi-Fi guesses can never place or drag the blue dot off the real walkway\n- Hard-gated all campus map fixes to accuracy \u003c= 35m across getLastKnownLocation, live GPS/Fused listeners, and mapLocate()\n- Verified CollegeMap Web Mercator projection matches Main Gate to \u003c 3cm",
+    "publishedAt":  "2026-12-28T08:31:20Z"
 }

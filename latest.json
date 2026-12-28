@@ -1,9 +1,9 @@
 {
-    "versionName":  "2.1.21",
-    "versionCode":  20121,
-    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.21/nickey-v2.1.21.apk",
-    "sha256":  "3956b466cb7eba3d35d219e683ee3ef8d36e4d16d8418957fcee25aabd76f4fc",
-    "sizeBytes":  16932679,
-    "notes":  "Fix 3D Campus Map not responding to touch, pan, or zoom\n\n- Skipped mounting HorizontalPager on top of the 3D Campus Map tab so all pan, pinch-zoom, rotate, and tap gestures go directly to the map WebView\n- Kept finger-tracking swipe active across Home, Timetable, People, and More tabs",
-    "publishedAt":  "2026-12-28T05:03:34Z"
+    "versionName":  "2.1.22",
+    "versionCode":  20122,
+    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.22/nickey-v2.1.22.apk",
+    "sha256":  "52b99dd58dc57a2142e155198a982945a32407f6673abf4ce9ca21fc89a2248e",
+    "sizeBytes":  16933003,
+    "notes":  "Live bus map upgrades, instant chat delivery, memory/crash fixes \u0026 higher GPS accuracy\n\n- Live Bus Map: every active bus now shows its bus number, accurate road-snapped location, directional heading arrow, speed, distance \u0026 ETA (rider names/photos remain private to accepted friends)\n- Fixed your blue dot freezing on the bus map: live 3s GPS tracking + reduced dead-reckoning coast time (12s -\u003e 4s)\n- Fixed delayed chat delivery: SSE flag only activates after receiving a real event, faster fallback polling (4s on Chats / 8s with SSE) \u0026 2s open-chat refresh\n- Crash \u0026 Low-RAM fixes (for Vivo V2575 / 4GB phones): raised low-RAM cutoff to 4200MB, added bounded LRU cache + 2x downsampling for theme/mascot bitmaps, frees background 3D Map WebView on low-RAM phones, async WebView destroy on BusScreen, and filters routine idle OS reclaim kills (\u003c120MB) from crash reports\n- Higher College Map GPS accuracy: Android 12+ FUSED_PROVIDER support, outlier jump rejection, accuracy-weighted fix selection \u0026 stationary EMA smoothing\n- Responsive mobile layouts: ellipsis and width bounds across ListRow values, shortcuts, SGPA pills \u0026 StatPills",
+    "publishedAt":  "2026-12-28T08:05:05Z"
 }

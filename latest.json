@@ -1,9 +1,9 @@
 {
-    "versionName":  "2.1.25",
-    "versionCode":  20125,
-    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.25/nickey-v2.1.25.apk",
-    "sha256":  "639403ec3f0f560ff4d228a92576d8d78020731af069a44cfadb7cc08bd4fd1b",
+    "versionName":  "2.1.26",
+    "versionCode":  20126,
+    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.26/nickey-v2.1.26.apk",
+    "sha256":  "6b690bbd6ae2701f075be48b63ec3d163ab954783f6adc23f6df3cd8caaeeb5c",
     "sizeBytes":  16933003,
-    "notes":  "Campus Map GPS precision lock (\u003c=35m satellite fixes only)\n\n- Removed coarse NETWORK_PROVIDER from the 3D Campus Map so 100m cell/Wi-Fi guesses can never place or drag the blue dot off the real walkway\n- Hard-gated all campus map fixes to accuracy \u003c= 35m across getLastKnownLocation, live GPS/Fused listeners, and mapLocate()\n- Verified CollegeMap Web Mercator projection matches Main Gate to \u003c 3cm",
-    "publishedAt":  "2026-12-28T08:31:20Z"
+    "notes":  "Always show blue dot indoors while protecting sharp GPS locks\n\n- Shows a best-effort blue dot indoors even on approximate (\u003e35m) fixes, with a clear note asking users to move near a window or outdoors for GPS\n- Protects sharp satellite fixes (\u003c=25m) so coarse (\u003e35m) cell/Wi-Fi guesses can never overwrite them for 3 minutes\n- Re-added balanced-power NETWORK_PROVIDER strictly as an indoor fallback",
+    "publishedAt":  "2026-12-28T08:38:30Z"
 }

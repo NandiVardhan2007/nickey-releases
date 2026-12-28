@@ -1,9 +1,9 @@
 {
-    "versionName":  "2.1.23",
-    "versionCode":  20123,
-    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.23/nickey-v2.1.23.apk",
-    "sha256":  "1b8d614a1cae2dd2cf2fab7d335355ed18c38cc5aba73124064e26671d0cc56c",
+    "versionName":  "2.1.24",
+    "versionCode":  20124,
+    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.24/nickey-v2.1.24.apk",
+    "sha256":  "0cf59307c981e758cbb00fa3313917f144cf0c90da7b3c07ca3e3439f39078f4",
     "sizeBytes":  16933003,
-    "notes":  "Faster startup, smoother scrolling \u0026 onboarding keyboard fix\n\n- Faster cold startup: moved ClassReminders, AttendanceWatch, and ChatAlerts scheduling off the main UI thread in MainActivity.onCreate() and deferred WalkService start past frame 1 in onResume()\n- Smoother Home scrolling: memoized derived attendance, exam, holiday, coming-up, and shortcut lists in DashboardScreen.kt to eliminate wasted work on every recomposition\n- Onboarding keyboard fix: added .imePadding() and bottom scroll clearance in NewUserTutorialScreen.kt so the keyboard never covers the display name or bio fields",
-    "publishedAt":  "2026-12-28T08:13:08Z"
+    "notes":  "High-accuracy GNSS fix for College Map \u0026 Live Bus Map\n\n- Explicitly request LocationRequest.QUALITY_HIGH_ACCURACY on Android 12+ for GPS_PROVIDER and FUSED_PROVIDER so phones use real satellite fixes (~3-5m) instead of stale 100m cell/Wi-Fi estimates\n- Prevent coarse network/fused estimates (\u003e30m) from overwriting sharper GPS satellite fixes (\u003c=20m) unless GPS is older than 2 minutes\n- Applied the same high-accuracy satellite tracking to your blue dot on the Live Bus Map",
+    "publishedAt":  "2026-12-28T08:20:51Z"
 }

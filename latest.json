@@ -1,9 +1,9 @@
 {
-    "versionName":  "2.1.20",
-    "versionCode":  20120,
-    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.20/nickey-v2.1.20.apk",
-    "sha256":  "1b7b95cbea9ca6b68414b78a5e7f7bebc3c7265e44df676d68e2b56ba7dacfef",
+    "versionName":  "2.1.21",
+    "versionCode":  20121,
+    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.21/nickey-v2.1.21.apk",
+    "sha256":  "3956b466cb7eba3d35d219e683ee3ef8d36e4d16d8418957fcee25aabd76f4fc",
     "sizeBytes":  16932679,
-    "notes":  "Fix 3D Campus Map getting stuck on mobile\n\n- Rebuilt collegemap atlas.js with the mobile stability fixes (low-power WebGL, deviceMemory \u003c= 4 light mode, shadows disabled in light mode, lower pixel ratio and ground canvas resolution)\n- Skipped parallel shader precompile (compileAsync) in bringIn() on phones and light mode to prevent hangs/crashes\n- Ensured loading screen (#boot) is always dismissed even if the initial render throws\n- Bumped mapVersion to 20261228h so cached web and Android versions load the rebuilt map bundle",
-    "publishedAt":  "2026-12-28T03:54:07Z"
+    "notes":  "Fix 3D Campus Map not responding to touch, pan, or zoom\n\n- Skipped mounting HorizontalPager on top of the 3D Campus Map tab so all pan, pinch-zoom, rotate, and tap gestures go directly to the map WebView\n- Kept finger-tracking swipe active across Home, Timetable, People, and More tabs",
+    "publishedAt":  "2026-12-28T05:03:34Z"
 }

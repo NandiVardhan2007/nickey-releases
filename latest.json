@@ -1,9 +1,9 @@
 {
-    "versionName":  "2.1.27",
-    "versionCode":  20127,
-    "apkUrl":  "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.27/nickey-v2.1.27.apk",
-    "sha256":  "d992210a479fe729e314da28485969c92d27611535271f88a3cbc6724d291095",
-    "sizeBytes":  16933003,
-    "notes":  "Switched support link to Just a Thanks \u0026 split Render/Vercel deployment\n\n- Replaced Buy Me a Coffee across Android and Web with https://justathanks.com/nickey (Support NICKEY / Just a Thanks)\n- Split deployment: backend-only build on Render (faster deploys) and Vercel SPA config with /api and /invite rewrites + *.vercel.app CORS support",
-    "publishedAt":  "2026-12-28T08:47:28Z"
+  "versionName": "2.1.28",
+  "versionCode": 20128,
+  "apkUrl": "https://github.com/NandiVardhan2007/nickey-releases/releases/download/v2.1.28/nickey-v2.1.28.apk",
+  "sha256": "99d057faeaf296e8452d0593d506860e35079ca6d564347360094b456ec935b4",
+  "sizeBytes": 16933003,
+  "notes": "Attendance now displays two decimal places. Sign in to view your own student records. Improved university semester and fee handling.",
+  "publishedAt": "2026-12-29T07:30:52Z"
 }
